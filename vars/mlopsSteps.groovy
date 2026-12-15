@@ -1,4 +1,4 @@
-﻿def runPythonStage(String scriptName, String args = "") {
+def runPythonStage(String scriptName, String args = "") {
     bat "python src/${scriptName} ${args}"
 }
 
